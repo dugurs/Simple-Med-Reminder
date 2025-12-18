@@ -1,0 +1,5 @@
+{
+  "name": "심플 복약 알림 (Simple Med Reminder)",
+  "description": "노인분들도 사용하기 쉬운 큰 글씨와 직관적인 디자인의 약 복용 알림 서비스입니다. 복용 관리부터 알람, 미루기 기능까지 제공합니다.",
+  "requestFramePermissions": []
+}
